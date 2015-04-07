@@ -9,7 +9,7 @@
 - [Ivan Karl](https://github.com/farfanoide)
 
 ## Documentación:
-# Entrega 1:
+### Entrega 1:
 
 - [Entrevista 1 - Bestnid versión 1.0](https://github.com/cam-ila/subastayar/blob/master/documentacion/entrega_1/Entrevista_1.pdf)
 - [Entrevista 2 - Bestnid versión 1.0](https://github.com/cam-ila/subastayar/blob/master/documentacion/entrega_1/Entrevista_2.pdf)
