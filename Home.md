@@ -18,4 +18,4 @@
 
 ### Entrega 2:
 
--[Diseño de datos 1.0](https://github.com/cam-ila/subastayar/blob/master/documentacion/entrega_2/Dise%C3%B1o-de-datos.pdf)
+- [Diseño de datos 1.0](https://github.com/cam-ila/subastayar/blob/master/documentacion/entrega_2/Dise%C3%B1o-de-datos.pdf)
