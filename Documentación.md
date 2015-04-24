@@ -1,4 +1,3 @@
-## Documentación:
 ### Entrega 1:
 
 - [Entrevista 1 - Bestnid versión 1.0](https://github.com/cam-ila/subastayar/blob/master/documentacion/entrega_1/Entrevista_1.pdf)
