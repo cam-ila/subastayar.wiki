@@ -17,3 +17,4 @@
 ### Entrega 4:
 
 - [Riesgos 1.0](documentacion/entrega_4/Riesgos-2015.pdf)
+- [Diseño de Interfaces 1.0](documentacion/entrega_4/Diseño de Interfaces-2015.pdf)
